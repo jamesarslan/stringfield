@@ -1,0 +1,11 @@
+services:
+  stringfield:
+    build: .
+    ports:
+      - "127.0.0.1:8320:8320"
+    init: true
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped

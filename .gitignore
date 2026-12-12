@@ -1,0 +1,8 @@
+node_modules
+dist
+target
+*.local.*
+.env*
+.qa/
+*.log
+.DS_Store
