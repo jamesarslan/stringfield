@@ -61,4 +61,4 @@ Visit [Stringfield on localhost](http://127.0.0.1:8320/). The container builds t
 
 ## License
 
-MIT © James Arslan. [Third-party notices](public/licenses.txt) cover the bundled Fraunces, DM Sans, IBM Plex Mono and Lucide assets.
+MITNC-1.0 © James Arslan. [Third-party notices](public/licenses.txt) cover the bundled Fraunces, DM Sans, IBM Plex Mono and Lucide assets.
